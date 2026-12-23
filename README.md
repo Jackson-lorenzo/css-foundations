@@ -1,1 +1,1 @@
-# css-foundations
+This is css foundations for the odin project.
